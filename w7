@@ -2,21 +2,23 @@
 using namespace std;
 
 int main()
+
 {
+    setlocale(0, "");
     string pass, rightpass;
     rightpass = "12345";
-    
+
     cout << "[ + ] Введите пароль: ";
     cin >> pass;
-    
+
     while (pass != rightpass)
     {
         cout << "[ - ] Неверный пароль!" << endl;
         cout << "[ + ] Введите пароль: ";
         cin >> pass;
     }
-    
+
     cout << "[ + ] Добро пожаловать!" << endl;
-    
+
     return 0;
 }
